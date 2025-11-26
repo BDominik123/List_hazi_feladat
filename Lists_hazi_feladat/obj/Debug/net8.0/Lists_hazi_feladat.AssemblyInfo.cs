@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Lists_hazi_feladat")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d07cb061851d634e7c055462e4d206f0fe8a20f9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4028d00b6845c45c027e6767f1d10920b377c387")]
 [assembly: System.Reflection.AssemblyProductAttribute("Lists_hazi_feladat")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Lists_hazi_feladat")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

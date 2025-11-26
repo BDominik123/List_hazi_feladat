@@ -127,6 +127,10 @@ namespace Lists_hazi_feladat
             int leghosszabMinusz = 0;
             int leghosszabbNulla = 0;
             int seged = 1;
+            if (jelek.Contains('+')) leghosszabPlusz = 1;
+            if (jelek.Contains('-')) leghosszabMinusz = 1;
+            if (jelek.Contains('0')) leghosszabbNulla = 1;
+
 
             for (int i = 1; i < jelek.Count;i++)
             {
@@ -156,7 +160,7 @@ namespace Lists_hazi_feladat
             if (leghosszabPlusz > leghosszabMinusz && leghosszabPlusz > leghosszabbNulla) legtobb = "+ amiből "+Convert.ToString(leghosszabPlusz);
             else if (leghosszabMinusz > leghosszabbNulla && leghosszabMinusz > leghosszabPlusz) legtobb = "- amiből " + Convert.ToString(leghosszabMinusz);
             else if (leghosszabbNulla > leghosszabMinusz && leghosszabbNulla > leghosszabPlusz) legtobb = "0 amiből " + Convert.ToString(leghosszabbNulla);
-            else legtobb = "mindegyikből ugyanannyi van";
+            else legtobb = "mindegyikből ugyanolyan hosszú sorozat";
 
             Console.WriteLine($"A leghosszabb azonos jelből álló sorozat hossza: {legtobb} van");
 

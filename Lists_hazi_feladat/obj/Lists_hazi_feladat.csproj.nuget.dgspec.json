@@ -1,20 +1,24 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Mechwart\\C# 11\\Lists_hazi_feladat\\List_hazi_feladat\\Lists_hazi_feladat\\Lists_hazi_feladat.csproj": {}
+    "C:\\Users\\balogh.dominik\\Desktop\\List_hazi_feladat\\Lists_hazi_feladat\\Lists_hazi_feladat.csproj": {}
   },
   "projects": {
-    "D:\\Mechwart\\C# 11\\Lists_hazi_feladat\\List_hazi_feladat\\Lists_hazi_feladat\\Lists_hazi_feladat.csproj": {
+    "C:\\Users\\balogh.dominik\\Desktop\\List_hazi_feladat\\Lists_hazi_feladat\\Lists_hazi_feladat.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Mechwart\\C# 11\\Lists_hazi_feladat\\List_hazi_feladat\\Lists_hazi_feladat\\Lists_hazi_feladat.csproj",
+        "projectUniqueName": "C:\\Users\\balogh.dominik\\Desktop\\List_hazi_feladat\\Lists_hazi_feladat\\Lists_hazi_feladat.csproj",
         "projectName": "Lists_hazi_feladat",
-        "projectPath": "D:\\Mechwart\\C# 11\\Lists_hazi_feladat\\List_hazi_feladat\\Lists_hazi_feladat\\Lists_hazi_feladat.csproj",
-        "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-        "outputPath": "D:\\Mechwart\\C# 11\\Lists_hazi_feladat\\List_hazi_feladat\\Lists_hazi_feladat\\obj\\",
+        "projectPath": "C:\\Users\\balogh.dominik\\Desktop\\List_hazi_feladat\\Lists_hazi_feladat\\Lists_hazi_feladat.csproj",
+        "packagesPath": "C:\\Users\\balogh.dominik\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\balogh.dominik\\Desktop\\List_hazi_feladat\\Lists_hazi_feladat\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\balogh.dominik\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -61,7 +65,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
